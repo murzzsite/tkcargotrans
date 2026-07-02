@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ТК КаргоТранс — Грузоперевозки по всей России</title>
+  <meta name="description" content="Грузоперевозки по всей России от 100 кг до 20 тонн. Собственный автопарк. Более 10 лет опыта. Работаем 24/7. Без скрытых наценок.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header" id="header">
+  <div class="container header__inner">
+    <a href="#" class="logo">
+      <span class="logo__icon">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="8" fill="#e85d04"/><path d="M4 20h16v-8H4v8zm2-6h12v4H6v-4zm17-2h-1v8h6v-4l-5-4zm-1 6v-4.5l3 2.5v2h-3z" fill="#fff"/></svg>
+      </span>
+      <span class="logo__text">КаргоТранс<span class="logo__suffix"> — по всей России</span></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#services">Услуги</a>
+      <a href="#advantages">Преимущества</a>
+      <a href="#cargo">Грузы</a>
+      <a href="#process">Как работаем</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <a href="tel:+70000000000" class="header__phone">+7 (000) 000-00-00</a>
+      <a href="#form" class="btn btn--accent">Заказать</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Меню">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">Работаем 24/7 · Более 10 лет опыта</div>
+      <h1 class="hero__title">Грузоперевозки<br>по всей России</h1>
+      <p class="hero__sub">Доставим ваш груз безопасно и точно в срок. Отдельными и попутными машинами — от 100 кг до 20 тонн.</p>
+      <div class="hero__btns">
+        <a href="#form" class="btn btn--accent btn--lg">Рассчитать стоимость</a>
+        <a href="tel:+70000000000" class="btn btn--outline btn--lg">Позвонить</a>
+      </div>
+      <div class="hero__stats">
+        <div class="hero__stat">
+          <strong data-target="10">0</strong><span>+</span>
+          <em>лет опыта</em>
+        </div>
+        <div class="hero__stat">
+          <strong data-target="5000">0</strong><span>+</span>
+          <em>доставок</em>
+        </div>
+        <div class="hero__stat">
+          <strong>20</strong><span>т</span>
+          <em>максимум</em>
+        </div>
+        <div class="hero__stat">
+          <strong>24/7</strong>
+          <em>работаем</em>
+        </div>
+      </div>
+    </div>
+    <div class="hero__card">
+      <div class="hero__card-title">Быстрый расчёт</div>
+      <form class="hero__form" id="heroForm">
+        <input type="text" name="name" placeholder="Ваше имя" required>
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+        <input type="text" name="route" placeholder="Откуда — Куда">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button type="submit" class="btn btn--accent btn--full">Получить расчёт</button>
+        <p class="hero__form-note">Ответим в течение 10 минут</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРЕИМУЩЕСТВА ===== -->
+<section class="section adv-section" id="advantages">
+  <div class="container">
+    <h2 class="section__title">Почему выбирают нас</h2>
+    <div class="adv-grid">
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M10 18l6 6 10-10" stroke="#e85d04" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Без скрытых наценок</h3>
+        <p>Называем цену сразу — окончательную. Никаких доплат в процессе доставки.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M18 10v8l5 3" stroke="#e85d04" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Точно в срок</h3>
+        <p>Соблюдаем оговорённые сроки. Вы всегда знаете, где находится ваш груз.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M12 24l4-8 4 5 3-4 3 7H12z" stroke="#e85d04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Собственный автопарк</h3>
+        <p>Подбираем оптимальный транспорт под любой груз — тент, рефрижератор, манипулятор.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M18 12a4 4 0 100 8 4 4 0 000-8zm0 10c-4 0-8 2-8 4v1h16v-1c0-2-4-4-8-4z" fill="#e85d04"/></svg>
+        </div>
+        <h3>Полная ответственность</h3>
+        <p>Несём материальную ответственность за груз на всём маршруте.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M10 14h16M10 18h10M10 22h6" stroke="#e85d04" stroke-width="2.5" stroke-linecap="round"/></svg>
+        </div>
+        <h3>Любые формы оплаты</h3>
+        <p>Карта, расчётный счёт с НДС и без НДС — работаем с физлицами и юрлицами.</p>
+      </div>
+      <div class="adv">
+        <div class="adv__icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="18" fill="#fff3ec"/><path d="M14 12h8v4l2 2-2 2v4h-8v-4l-2-2 2-2v-4z" stroke="#e85d04" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <h3>Работаем 24/7</h3>
+        <p>Принимаем заявки и консультируем в любое время суток без выходных.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== УСЛУГИ ===== -->
+<section class="section srv-section" id="services">
+  <div class="container">
+    <h2 class="section__title">Наши услуги</h2>
+    <p class="section__sub">Полный спектр грузоперевозок по России — подберём решение под ваш груз и бюджет</p>
+    <div class="srv-grid">
+      <div class="srv">
+        <div class="srv__icon">🚛</div>
+        <h3>Перевозка отдельной машиной</h3>
+        <p>Ваш груз едет без попутчиков — максимальная скорость и безопасность</p>
+        <div class="srv__price">от 15 000 ₽</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon">📦</div>
+        <h3>Попутные перевозки</h3>
+        <p>Сборный груз — от 100 кг. Выгодно для небольших партий</p>
+        <div class="srv__price">от 2 500 ₽</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon">⚠️</div>
+        <h3>Негабаритные грузы</h3>
+        <p>Крупные конструкции, оборудование, длинномерный груз</p>
+        <div class="srv__price">по запросу</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon">🏚</div>
+        <h3>Домашние переезды</h3>
+        <p>Перевезём мебель и личные вещи бережно и быстро</p>
+        <div class="srv__price">от 5 000 ₽</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon">🚘</div>
+        <h3>Перевозка автомобилей</h3>
+        <p>Транспортировка легковых авто и спецтехники по всей России</p>
+        <div class="srv__price">от 8 000 ₽</div>
+      </div>
+      <div class="srv">
+        <div class="srv__icon">🏭</div>
+        <h3>Промышленные грузы</h3>
+        <p>Металл, трубы, оборудование, станки, строительные материалы</p>
+        <div class="srv__price">по запросу</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ЧТО ПЕРЕВОЗИМ ===== -->
+<section class="section cargo-section" id="cargo">
+  <div class="container">
+    <h2 class="section__title">Что перевозим</h2>
+    <div class="cargo-grid">
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🏭</span>
+        <span>Сырьё, металл, трубы</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🧱</span>
+        <span>Стройматериалы, бумага, ЖБИ</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">⚙</span>
+        <span>Оборудование, станки, модули</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🏚</span>
+        <span>Домашние переезды</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🎁</span>
+        <span>Товарные ценности, личные вещи</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🚘</span>
+        <span>Автомобили и спецтехника</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">🌾</span>
+        <span>Сельскохозяйственные грузы</span>
+      </div>
+      <div class="cargo-item">
+        <span class="cargo-item__icon">📦</span>
+        <span>Паллеты, коробки, упаковки</span>
+      </div>
+    </div>
+    <div class="cargo-capacity">
+      <div class="capacity-item">
+        <strong>от 100 кг</strong>
+        <span>минимальный вес</span>
+      </div>
+      <div class="capacity-divider"></div>
+      <div class="capacity-item">
+        <strong>до 20 тонн</strong>
+        <span>максимальный вес</span>
+      </div>
+      <div class="capacity-divider"></div>
+      <div class="capacity-item">
+        <strong>вся Россия</strong>
+        <span>зона работы</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ПРАЙС ===== -->
+<section class="section price-section">
+  <div class="container">
+    <h2 class="section__title">Ориентировочные цены</h2>
+    <p class="section__sub">Точная стоимость зависит от маршрута и типа груза — рассчитаем за 10 минут</p>
+    <div class="price-table-wrap">
+      <table class="price-table">
+        <thead>
+          <tr><th>Услуга</th><th>Вес</th><th>Стоимость</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Попутный груз (сборная машина)</td><td>до 500 кг</td><td>от 2 500 ₽</td></tr>
+          <tr><td>Попутный груз (сборная машина)</td><td>до 1 000 кг</td><td>от 4 500 ₽</td></tr>
+          <tr><td>Попутный груз (сборная машина)</td><td>до 3 000 кг</td><td>от 9 000 ₽</td></tr>
+          <tr><td>Отдельная машина (тент 5т)</td><td>до 5 000 кг</td><td>от 15 000 ₽</td></tr>
+          <tr><td>Отдельная машина (тент 10т)</td><td>до 10 000 кг</td><td>от 25 000 ₽</td></tr>
+          <tr><td>Отдельная машина (фура 20т)</td><td>до 20 000 кг</td><td>от 40 000 ₽</td></tr>
+          <tr><td>Домашний переезд</td><td>до 2 000 кг</td><td>от 5 000 ₽</td></tr>
+          <tr><td>Перевозка автомобиля</td><td>—</td><td>от 8 000 ₽</td></tr>
+          <tr><td>Негабаритный груз</td><td>любой</td><td>по запросу</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="price-note">* Цены ориентировочные для направлений по России. Окончательная стоимость — после расчёта маршрута.</p>
+  </div>
+</section>
+
+<!-- ===== ПРОЦЕСС ===== -->
+<section class="section process-section" id="process">
+  <div class="container">
+    <h2 class="section__title">Как мы работаем</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step__num">01</div>
+        <h3>Оставьте заявку</h3>
+        <p>Позвоните или заполните форму — опишите груз, маршрут и удобные сроки</p>
+      </div>
+      <div class="step__arrow">→</div>
+      <div class="step">
+        <div class="step__num">02</div>
+        <h3>Расчёт за 10 минут</h3>
+        <p>Менеджер перезвонит, уточнит детали и назовёт точную стоимость</p>
+      </div>
+      <div class="step__arrow">→</div>
+      <div class="step">
+        <div class="step__num">03</div>
+        <h3>Договор и оплата</h3>
+        <p>Оформляем документы, выбираем удобный способ оплаты</p>
+      </div>
+      <div class="step__arrow">→</div>
+      <div class="step">
+        <div class="step__num">04</div>
+        <h3>Подача транспорта</h3>
+        <p>Подбираем оптимальное транспортное средство и забираем груз в указанное время</p>
+      </div>
+      <div class="step__arrow">→</div>
+      <div class="step">
+        <div class="step__num">05</div>
+        <h3>Доставка и отчёт</h3>
+        <p>Доставляем точно в срок. Предоставляем все необходимые документы</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ОТЗЫВЫ ===== -->
+<section class="section reviews-section" id="reviews">
+  <div class="container">
+    <h2 class="section__title">Отзывы клиентов</h2>
+    <div class="rating-bar">
+      <div class="rating-stars">★★★★★</div>
+      <strong>4.9</strong>
+      <span>из 5 — на основе более 200 перевозок</span>
+    </div>
+    <div class="reviews-grid">
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">А</div>
+          <div>
+            <strong>Андрей К.</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Перевозили оборудование из Москвы в Новосибирск. Всё пришло целым, без задержек. Менеджер на связи был на протяжении всего маршрута. Рекомендую!</p>
+      </div>
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">М</div>
+          <div>
+            <strong>Марина В.</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Делали переезд из одного города в другой. Ребята упаковали всё аккуратно, ни одна вещь не пострадала. Цена оказалась именно такой, как сказали — никаких сюрпризов.</p>
+      </div>
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">С</div>
+          <div>
+            <strong>Сергей Д. (ООО «СтройГрупп»)</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Регулярно возим строительные материалы. Работаем с КаргоТранс уже больше двух лет. Никогда не подводили по срокам. Документы с НДС — всё чисто и вовремя.</p>
+      </div>
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">О</div>
+          <div>
+            <strong>Ольга Т.</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Перевозили металлоконструкции — груз негабаритный, боялась проблем. Всё согласовали быстро, разрешения оформили сами. Груз доставлен без повреждений.</p>
+      </div>
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">И</div>
+          <div>
+            <strong>Иван Р.</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Отправлял попутным грузом партию товара. Дёшево и дошло быстро. Для небольших объёмов — отличный вариант. Буду обращаться ещё.</p>
+      </div>
+      <div class="review">
+        <div class="review__top">
+          <div class="review__avatar">Н</div>
+          <div>
+            <strong>Николай Б. (ИП)</strong>
+            <div class="review__stars">★★★★★</div>
+          </div>
+        </div>
+        <p>Работаем без НДС, КаргоТранс без проблем оформили всё под нас. Гибкий подход к клиентам — это редкость. Спасибо за надёжность!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section faq-section">
+  <div class="container">
+    <h2 class="section__title">Часто задаваемые вопросы</h2>
+    <div class="faq">
+      <details class="faq__item">
+        <summary>Какой минимальный и максимальный вес для перевозки?</summary>
+        <div class="faq__body">Принимаем грузы от 100 кг до 20 тонн. Для небольших партий используем попутные машины — это выгоднее. Для крупных грузов подбираем транспорт нужной грузоподъёмности.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Как рассчитывается стоимость перевозки?</summary>
+        <div class="faq__body">Стоимость зависит от расстояния, веса и типа груза. Позвоните нам или оставьте заявку — рассчитаем точную цену за 10 минут. Скрытых наценок нет.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Вы перевозите негабаритные грузы?</summary>
+        <div class="faq__body">Да. Перевозим крупные конструкции, длинномерный груз, промышленное оборудование. Самостоятельно оформляем необходимые разрешения для негабаритных перевозок.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Какие документы вы предоставляете?</summary>
+        <div class="faq__body">Предоставляем товарно-транспортную накладную (ТТН), договор, счёт и акт выполненных работ. Работаем с НДС и без НДС — для юридических лиц и ИП.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Как долго везут груз?</summary>
+        <div class="faq__body">Сроки зависят от маршрута. Ориентировочно: 1 000 км — 1-2 дня, 3 000 км — 3-4 дня. Точные сроки сообщим при оформлении заявки и будем соблюдать их.</div>
+      </details>
+      <details class="faq__item">
+        <summary>Можно ли отследить груз в пути?</summary>
+        <div class="faq__body">Да. Вы можете в любой момент позвонить менеджеру — он свяжется с водителем и сообщит местоположение груза. Работаем 24/7.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ФОРМА + КАРТА ===== -->
+<section class="section form-section" id="form">
+  <div class="container">
+    <div class="form-map-grid">
+      <div class="form-wrap">
+        <h2>Рассчитать стоимость</h2>
+        <p class="form-sub">Заполните форму — перезвоним в течение 10 минут</p>
+        <form id="leadForm">
+          <input type="text" name="name" placeholder="Ваше имя" required>
+          <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" required>
+          <input type="text" name="route" placeholder="Маршрут (откуда — куда)">
+          <input type="text" name="cargo" placeholder="Тип груза и вес">
+          <textarea name="comment" placeholder="Комментарий" rows="3"></textarea>
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+          <button type="submit" class="btn btn--accent btn--full">Отправить заявку</button>
+        </form>
+      </div>
+      <div class="map-wrap">
+        <iframe
+          src="https://yandex.ru/map-widget/v1/?ll=37.618423,55.751244&z=10&l=map"
+          width="100%" height="100%" frameborder="0" allowfullscreen style="border-radius:12px;min-height:340px"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== КОНТАКТЫ ===== -->
+<section class="section contacts-section" id="contacts">
+  <div class="container">
+    <h2 class="section__title">Контакты</h2>
+    <div class="contacts-grid">
+      <div class="contact-card">
+        <div class="contact-card__icon">📞</div>
+        <h4>Телефон</h4>
+        <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+        <span>Работаем 24/7</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card__icon">💬</div>
+        <h4>ВКонтакте</h4>
+        <a href="https://vk.com/tkcargotrans" target="_blank">vk.com/tkcargotrans</a>
+        <span>Напишите нам</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card__icon">📧</div>
+        <h4>Email</h4>
+        <a href="mailto:info@example.com">info@example.com</a>
+        <span>Ответим в течение часа</span>
+      </div>
+      <div class="contact-card">
+        <div class="contact-card__icon">🕐</div>
+        <h4>Режим работы</h4>
+        <strong>Круглосуточно</strong>
+        <span>Без выходных</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__logo">
+      <a href="#" class="logo">
+        <span class="logo__text">КаргоТранс</span>
+      </a>
+      <p>Грузоперевозки по всей России.<br>Надёжность, проверенная временем.</p>
+    </div>
+    <div class="footer__links">
+      <a href="#services">Услуги</a>
+      <a href="#advantages">Преимущества</a>
+      <a href="#process">Как работаем</a>
+      <a href="#form">Заявка</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+    <div class="footer__copy">
+      © <span id="year"></span> ТК КаргоТранс. Все права защищены.
+    </div>
+  </div>
+</footer>
+
+<!-- FAB -->
+<a href="https://vk.com/tkcargotrans" class="fab" target="_blank" rel="noopener" aria-label="ВКонтакте">
+  <svg width="28" height="28" viewBox="0 0 28 28" fill="none"><path d="M14 2C7.373 2 2 7.373 2 14s5.373 12 12 12 12-5.373 12-12S20.627 2 14 2zm5.5 15.5h-1.7c-.6 0-.8-.5-1.9-1.6-1-.9-1.4-.9-1.7 0 0 1.2-.3 1.6-1.2 1.6-1.5 0-3.2-.9-4.4-2.6-1.8-2.4-2.3-4.2-2.3-4.5 0-.3.2-.5.5-.5h1.7c.4 0 .5.2.6.5.4 1.1 1.1 2.2 1.4 2.2.2 0 .3-.1.3-.7V10c-.1-.7-.5-.8-.5-1.1 0-.2.2-.4.4-.4h2.7c.3 0 .5.2.5.5v2.8c0 .3.1.4.2.4.2 0 .4-.1.8-.5 1.2-1.4 2.1-3.2 2.1-3.2.1-.2.3-.4.6-.4h1.7c.5 0 .6.3.5.5l-2 3.3c-.2.3-.2.4 0 .7l2.2 3c.3.4.1.7-.3.7z" fill="white"/></svg>
+</a>
+
+<script src="script.js"></script>
+</body>
+</html>
